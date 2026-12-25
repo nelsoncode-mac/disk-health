@@ -31,8 +31,10 @@ Disk Health presents drive health information in a clean, understandable Mac int
 ## Key Capabilities
 
 - **Drive Health Overview**: View internal and connected external drives in one list that refreshes automatically as drives are plugged in or removed, with `Enclosure`, `Disk`, and `SMART` tabs.
-- **Plain-English Health Status**: Translates raw drive readings into clear statuses (`Healthy`, `Needs Attention`, `Unknown`, or `Unavailable`) and separates cable/interface warnings from actual media issues.
+- **Plain-English Health Status**: Translates raw drive readings into clear statuses (`Good`, `Caution`, `Unknown`, or `Unavailable`) and separates cable/interface warnings from actual media issues.
+- **Honest Unavailable States**: When a device or USB bridge cannot report SMART data, risk and error cards display `N/A` instead of misleading zero counts.
 - **Safe Eject & On-Demand Permission**: Safely eject multi-volume external drives directly from the toolbar after checking them.
+- **English & Simplified Chinese**: Automatically follows your macOS system language.
 
 ## How It Works
 
@@ -53,6 +55,7 @@ See [License Details](https://nelsoncode.com/license/?utm_source=github&utm_medi
 
 ## Support & Releases
 
+- **User Guide & FAQ**: [USER_GUIDE.md](./USER_GUIDE.md)
 - **Release Notes**: [CHANGELOG.md](./CHANGELOG.md) · [Releases](https://github.com/nelsoncode-mac/disk-health/releases)
 - **Help & FAQ**: [nelsoncode.com/support/disk-health](https://nelsoncode.com/support/disk-health/?utm_source=github&utm_medium=repo&utm_campaign=disk-health)
 - **Feedback**: [nelsoncode.com/feedback](https://nelsoncode.com/feedback/?utm_source=github&utm_medium=repo&utm_campaign=disk-health)

@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "slug": "disk-health",
+  "name": "Disk Health",
+  "role": "Understand your drives.",
+  "category": "Drive Health & Monitoring",
+  "badge": "For macOS",
+  "version": "1.0.65",
+  "build": "74",
+  "min_macos": "14.0",
+  "platform_label": "macOS 14 (Sonoma) or later",
+  "architecture": "Apple Silicon (M1 or newer)",
+  "price_usd": "9.90",
+  "trial_days": 7,
+  "updated_at": "2026-12-25",
+  "product_url": "https://nelsoncode.com/products/disk-health/",
+  "support_url": "https://nelsoncode.com/support/disk-health/",
+  "download_url": "https://nelsoncode.com/download/",
+  "seo": {
+    "title": "Disk Health for Mac – Understand Your Drives | Nelson Code",
+    "description": "Check internal and external Mac drive health in plain English. Read-only SMART diagnostics, USB bridge details, safe eject, and 7-day free trial."
+  },
+  "marketing": {
+    "hero_title": "Understand your drives.",
+    "tagline": "Check the health of your Mac internal and external drives clearly so you know which backups you can still trust.",
+    "short_desc": "Read-only SMART health diagnostics, USB enclosure details, and safe eject for Mac internal and external drives.",
+    "situation_title": "Your files depend on drives you rarely inspect.",
+    "situation_body": "Internal SSDs and external hard drives quietly carry years of work, photo archives, and backups—until a drive starts slowing down, disconnecting, or failing without an obvious warning.",
+    "pain_points": [
+      {
+        "title": "Drive health is hidden out of sight",
+        "desc": "macOS only surfaces a basic pass/fail status buried inside system reports, with little context for cables, wear, or older drives."
+      },
+      {
+        "title": "Uncertainty around aging external drives",
+        "desc": "Before reusing an older drive or trusting it with important archives, it is hard to tell whether the hardware is still dependable."
+      },
+      {
+        "title": "Cryptic diagnostic tools",
+        "desc": "Raw command-line outputs are full of unexplained numbers and vendor codes that make routine drive checks intimidating."
+      }
+    ],
+    "solution_title": "Clear drive diagnostics without touching your data.",
+    "solution_body": "Disk Health presents internal and external drive details in a calm, native Mac interface—translating raw ATA and NVMe SMART data into plain-English statuses so you can plan backups or replacements before problems escalate.",
+    "highlights": [
+      {
+        "title": "Plain-English health statuses",
+        "desc": "Translates raw SMART readings into clear statuses (Good, Caution, Unknown, or Unavailable) and separates cable or bridge CRC warnings from actual media faults."
+      },
+      {
+        "title": "Enclosure, Disk, and SMART tabs",
+        "desc": "Inspect USB bridge chipsets and link speed alongside physical disk properties, ATA attributes, NVMe metrics, self-test logs, and raw JSON output."
+      },
+      {
+        "title": "Strictly read-only with on-demand permission",
+        "desc": "Never modifies or formats your drives. macOS asks for administrator permission once per session only when reading detailed SMART data, and your password is never stored."
+      },
+      {
+        "title": "Safe eject and automatic refresh",
+        "desc": "Updates automatically as external drives connect or disconnect, and safely ejects multi-volume external drives directly from the toolbar."
+      }
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Connect your drives",
+        "desc": "Open Disk Health to see your Mac's internal drive and connected external drives listed automatically."
+      },
+      {
+        "step": "02",
+        "title": "Review drive and SMART details",
+        "desc": "Switch between Enclosure, Disk, and SMART tabs. macOS asks for administrator permission once per session when reading detailed health data."
+      },
+      {
+        "step": "03",
+        "title": "Act clearly and eject safely",
+        "desc": "Use clear health statuses to plan backups or replacements, then click Eject to unmount external drives cleanly."
+      }
+    ],
+    "requirements": {
+      "Platform": "macOS 14 (Sonoma) or later",
+      "Architecture": "Apple Silicon (M1 or newer)",
+      "License": "$9.90 paid license · 7-day free trial included"
+    },
+    "faqs": [
+      {
+        "q": "Can Disk Health erase or modify files on my drives?",
+        "a": "No. Disk Health is strictly read-only. It inspects hardware properties and SMART health reports without formatting, writing, or reorganizing any files."
+      },
+      {
+        "q": "Why does macOS ask for my administrator password?",
+        "a": "Reading detailed ATA and NVMe SMART data requires elevated access to the physical drive. macOS asks once per session when you read SMART data, and Disk Health never saves your password."
+      },
+      {
+        "q": "Does it work with external USB drives and enclosures?",
+        "a": "Yes, for USB enclosures and bridge chipsets that allow SMART pass-through. Ordinary USB flash drives and some bridges do not expose SMART data; in those cases Disk Health displays Unknown instead of guessing."
+      },
+      {
+        "q": "Can Disk Health guarantee a drive will not fail?",
+        "a": "No software can predict every sudden hardware failure. SMART health reports are a practical diagnostic reference and do not replace independent backups."
+      }
+    ]
+  },
+  "support": {
+    "lead": "Learn how to inspect internal and external Mac drives, read SMART statuses accurately, and safely eject external storage.",
+    "getting_started": [
+      {
+        "step": "01",
+        "title": "Install and open Disk Health",
+        "desc": "Drag Disk Health from the downloaded disk image into your Applications folder and launch it on macOS 14 or later."
+      },
+      {
+        "step": "02",
+        "title": "Select a drive from the sidebar",
+        "desc": "Your internal drive and any connected external drives appear automatically. The list refreshes when drives are plugged in or removed."
+      },
+      {
+        "step": "03",
+        "title": "Check Enclosure and Disk details",
+        "desc": "Review USB vendor, bridge chipset match, link speed, capacity, protocol, and partition scheme without requiring elevated permission."
+      },
+      {
+        "step": "04",
+        "title": "Open the SMART tab to inspect health",
+        "desc": "Click Read SMART or switch to the SMART tab. Approve the macOS administrator prompt once per session to load detailed ATA or NVMe health data."
+      }
+    ],
+    "does": [
+      "Displays internal and external physical drives automatically and refreshes on hot-plug events.",
+      "Reads ATA and NVMe SMART health data, temperature, power-on time, self-test logs, and error logs.",
+      "Translates drive status into clear ratings: Good, Caution, Unknown, or Unavailable.",
+      "Separates cable or USB bridge CRC transfer warnings from actual media faults.",
+      "Safely ejects multi-volume external drives and verifies no volumes remain mounted."
+    ],
+    "does_not": [
+      "Does not format, erase, repair, partition, or modify any files on your drives.",
+      "Does not save your administrator password.",
+      "Does not show false green 0-risk indicators when SMART data cannot be read.",
+      "Does not guarantee prediction of sudden electronic or controller failures.",
+      "Does not replace regular independent backups."
+    ],
+    "tips": [
+      {
+        "title": "Seeing Unknown on a USB flash drive?",
+        "desc": "Most USB flash drives and some USB enclosures do not expose SMART pass-through on macOS. Disk Health reports Unknown and marks risk fields as N/A rather than guessing."
+      },
+      {
+        "title": "Check cables for CRC warnings",
+        "desc": "UDMA CRC errors (ID 199) usually point to a loose cable, port, or USB bridge rather than a failing drive. Try another cable or direct port and monitor whether the count increases."
+      },
+      {
+        "title": "Wait before unplugging mechanical drives",
+        "desc": "After clicking Eject on an external HDD, wait 3–5 seconds for the drive to spin down before unplugging."
+      },
+      {
+        "title": "Switch languages with macOS",
+        "desc": "Disk Health follows your macOS system language and supports English and Simplified Chinese."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why does an older drive show Caution?",
+        "a": "Caution appears when the drive reports a failed SMART check, a failing attribute, non-zero bad-sector or uncorrectable media counts, ATA error log records, failed self-tests, or NVMe critical warnings. Back up important data first and review the listed evidence."
+      },
+      {
+        "q": "What is the difference between Good and Unknown?",
+        "a": "Good means SMART data was successfully read and no media errors or warnings were detected. Unknown means not enough SMART data was available to assess health—for example, on a USB flash drive or unsupported bridge."
+      },
+      {
+        "q": "Why do I see an administrator prompt once per session?",
+        "a": "macOS restricts low-level SMART queries on physical drives to authorized processes. Disk Health starts a temporary session helper when you read SMART data, reuses it during the same session, and clears it on exit."
+      },
+      {
+        "q": "How do I check for app updates?",
+        "a": "Open the Disk Health menu in the menu bar and choose Check for Updates…. You can also download the latest installer directly from nelsoncode.com/download."
+      },
+      {
+        "q": "Does Disk Health work offline?",
+        "a": "Yes. Once your 7-day trial has been started or your paid license has been activated, Disk Health works offline on that Mac."
+      }
+    ],
+    "activation_steps": [
+      "Open Disk Health and click the trial badge in the footer or choose License… from the app menu.",
+      "Connect to the internet once to start your 7-day free trial, with all features unlocked.",
+      "Purchase a one-time $9.90 license from nelsoncode.com and paste your license key into the License window.",
+      "Click Activate to unlock Disk Health on this Mac permanently."
+    ]
+  }
+}
